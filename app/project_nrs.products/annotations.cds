@@ -1,0 +1,1 @@
+using project_nrsSrv as service from '../../srv/service';

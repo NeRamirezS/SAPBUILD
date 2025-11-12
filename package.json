@@ -25,7 +25,8 @@
     "cds-watch": "cds watch --open",
     "watch-project_nrs.purchases": "cds watch --open project_nrs.purchases/webapp/index.html?sap-ui-xx-viewCache=false",
     "watch-project_nrs.customers": "cds watch --open project_nrs.customers/webapp/index.html?sap-ui-xx-viewCache=false",
-    "watch-project_nrs.redemptions": "cds watch --open project_nrs.redemptions/webapp/index.html?sap-ui-xx-viewCache=false"
+    "watch-project_nrs.redemptions": "cds watch --open project_nrs.redemptions/webapp/index.html?sap-ui-xx-viewCache=false",
+    "watch-project_nrs.products": "cds watch --open project_nrs.products/webapp/index.html?sap-ui-xx-viewCache=false"
   },
   "private": true,
   "cds": {
@@ -48,6 +49,7 @@
   "sapux": [
     "app/project_nrs.purchases",
     "app/project_nrs.customers",
-    "app/project_nrs.redemptions"
+    "app/project_nrs.redemptions",
+    "app/project_nrs.products"
   ]
 }
