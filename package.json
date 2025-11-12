@@ -1,0 +1,53 @@
+{
+  "name": "project_nrs",
+  "version": "1.0.0",
+  "description": "A simple CAP project.",
+  "dependencies": {
+    "@cap-js/hana": "^2",
+    "@sap-cloud-sdk/http-client": "^4.1.2",
+    "@sap-cloud-sdk/util": "^4.1.2",
+    "@sap/cds": "^9",
+    "@sap/low-code-event-handler": "^1.2.5",
+    "@sap/xsenv": ">=3.3.2 <3.3.3",
+    "@sap/xssec": "^4.11.1",
+    "express": "^4",
+    "hdb": "^2.26.2",
+    "passport": "^0.7.0"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^2",
+    "@sap/dev-cap-tools": "^1.31.0"
+  },
+  "scripts": {
+    "start": "cds-serve",
+    "start-local": "npm run generate-entry-point && npm run cds-watch",
+    "generate-entry-point": "dev-cap-tools gen-entrypoint",
+    "cds-watch": "cds watch --open",
+    "watch-project_nrs.purchases": "cds watch --open project_nrs.purchases/webapp/index.html?sap-ui-xx-viewCache=false",
+    "watch-project_nrs.customers": "cds watch --open project_nrs.customers/webapp/index.html?sap-ui-xx-viewCache=false",
+    "watch-project_nrs.redemptions": "cds watch --open project_nrs.redemptions/webapp/index.html?sap-ui-xx-viewCache=false"
+  },
+  "private": true,
+  "cds": {
+    "requires": {
+      "[production]": {
+        "db": "hana",
+        "auth": "xsuaa"
+      },
+      "auth": {
+        "[development]": {
+          "kind": "dummy"
+        },
+        "[production]": {
+          "kind": "xsuaa"
+        }
+      }
+    }
+  },
+  "lcap": true,
+  "sapux": [
+    "app/project_nrs.purchases",
+    "app/project_nrs.customers",
+    "app/project_nrs.redemptions"
+  ]
+}
